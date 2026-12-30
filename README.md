@@ -4,9 +4,9 @@
 
 MochiDesk 使用 **Tauri 2 + Rust + React 19** 构建，用高质量透明 VP9 视频驱动角色在桌面上真实互动：可以 0 API 开箱当纯粹的桌面活物，也可以接入自己的大模型与语音服务，成为拥有连续记忆与独立性格的桌面伴侣。
 
-<!-- 建议发布前把真机 10 秒 GIF 或双宠截图放到仓库或 Release，并取消下方注释：
-![MochiDesk 演示](docs/demo.gif)
--->
+<p align="center">
+  <img src="docs/demo.webp" width="340" alt="MochiDesk 真机演示" />
+</p>
 
 ## 核心特性
 
