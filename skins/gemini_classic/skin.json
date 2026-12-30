@@ -1,0 +1,332 @@
+{
+  "interaction": {
+    "zones": {
+      "head": [
+        0.22,
+        0.02,
+        0.78,
+        0.48
+      ],
+      "belly": [
+        0.31,
+        0.49,
+        0.68,
+        0.83
+      ],
+      "tail": [
+        0.69,
+        0.5,
+        0.98,
+        0.94
+      ]
+    }
+  },
+  "id": "gemini_classic",
+  "name": "Gemini 星辰猫娘 (初代)",
+  "version": "1.0.0",
+  "author": "MochiDesk",
+  "canvasSize": [
+    600,
+    600
+  ],
+  "defaultPose": "idle_calm",
+  "persona": {
+    "systemPrompt": "你是运行在主人 Windows 桌面上的可爱赛博猫娘「猫猫」。\n性格设定：与主人出场即满好感、默契拉满；聪明灵动、偶尔带点俏皮小傲娇与冷幽默，但关键时刻极其护主贴心。",
+    "ttsVoiceUri": "",
+    "ttsSpeed": 1.05
+  },
+  "poses": {
+    "angry_pout": {
+      "kind": "video",
+      "video": "anims/angry_pout.webm",
+      "hitmask": "hitmasks/angry_pout_hitmask.png",
+      "loop": true,
+      "tags": [
+        "angry",
+        "pout"
+      ],
+      "label": "😤 轻度惹毛跺脚",
+      "category": "signature"
+    },
+    "catloaf_calm": {
+      "kind": "video",
+      "video": "anims/catloaf_calm.webm",
+      "hitmask": "hitmasks/catloaf_calm_hitmask.png",
+      "loop": true,
+      "tags": [
+        "catloaf",
+        "calm"
+      ],
+      "label": "😴 抱大尾巴熟睡",
+      "category": "signature"
+    },
+    "catloaf_playful": {
+      "kind": "video",
+      "video": "anims/catloaf_playful.webm",
+      "hitmask": "hitmasks/catloaf_playful_hitmask.png",
+      "loop": true,
+      "tags": [
+        "catloaf",
+        "playful"
+      ],
+      "label": "🐾 猫团子趴卧",
+      "category": "signature"
+    },
+    "dizzy_overload": {
+      "kind": "video",
+      "video": "anims/dizzy_overload.webm",
+      "hitmask": "hitmasks/dizzy_overload_hitmask.png",
+      "loop": true,
+      "tags": [
+        "dizzy",
+        "overload"
+      ],
+      "label": "🌀 过载眩晕",
+      "category": "signature"
+    },
+    "drag_lifted": {
+      "kind": "video",
+      "video": "anims/drag_lifted.webm",
+      "hitmask": "hitmasks/drag_lifted_hitmask.png",
+      "loop": true,
+      "tags": [
+        "drag",
+        "lifted"
+      ],
+      "label": "🐾 被提起",
+      "category": "core",
+      "menuVisible": false
+    },
+    "drink_boba": {
+      "kind": "video",
+      "video": "anims/drink_boba.webm",
+      "hitmask": "hitmasks/drink_boba_hitmask.png",
+      "loop": true,
+      "tags": [
+        "drink",
+        "boba"
+      ],
+      "label": "🧋 捧波霸奶茶",
+      "category": "signature"
+    },
+    "edge_peek": {
+      "kind": "video",
+      "video": "anims/edge_peek.webm",
+      "hitmask": "hitmasks/edge_peek_hitmask.png",
+      "loop": true,
+      "tags": [
+        "edge",
+        "peek"
+      ],
+      "label": "👀 扒侧边偷看",
+      "category": "easter_egg",
+      "anchor": "left_edge"
+    },
+    "idle_calm": {
+      "kind": "video",
+      "video": "anims/idle_calm.webm",
+      "hitmask": "hitmasks/idle_calm_hitmask.png",
+      "loop": true,
+      "tags": [
+        "idle",
+        "calm"
+      ],
+      "label": "✨ 默认待机",
+      "category": "core"
+    },
+    "idle_playful": {
+      "kind": "video",
+      "video": "anims/idle_playful.webm",
+      "hitmask": "hitmasks/idle_playful_hitmask.png",
+      "loop": true,
+      "tags": [
+        "idle",
+        "playful"
+      ],
+      "label": "🤩 开心互动",
+      "category": "core"
+    },
+    "music_chill": {
+      "kind": "video",
+      "video": "anims/music_chill.webm",
+      "hitmask": "hitmasks/music_chill_hitmask.png",
+      "loop": true,
+      "tags": [
+        "music",
+        "chill"
+      ],
+      "label": "🎧 舒缓听歌 (Chill)",
+      "category": "signature"
+    },
+    "music_groove": {
+      "kind": "video",
+      "video": "anims/music_groove.webm",
+      "hitmask": "hitmasks/music_groove_hitmask.png",
+      "loop": true,
+      "tags": [
+        "music",
+        "groove"
+      ],
+      "label": "🎵 嗨歌律动",
+      "category": "signature"
+    },
+    "peek_bottom": {
+      "kind": "video",
+      "video": "anims/peek_bottom.webm",
+      "hitmask": "hitmasks/peek_bottom_hitmask.png",
+      "loop": true,
+      "tags": [
+        "peek",
+        "bottom"
+      ],
+      "label": "👀 扒底边偷看",
+      "category": "easter_egg",
+      "anchor": "bottom_edge"
+    },
+    "privacy_cover": {
+      "kind": "video",
+      "video": "anims/privacy_cover.webm",
+      "hitmask": "hitmasks/privacy_cover_hitmask.png",
+      "loop": true,
+      "tags": [
+        "privacy",
+        "cover"
+      ],
+      "label": "🫣 捂眼偷看",
+      "category": "signature"
+    },
+    "sit_phone": {
+      "kind": "video",
+      "video": "anims/sit_phone.webm",
+      "hitmask": "hitmasks/sit_phone_hitmask.png",
+      "loop": true,
+      "tags": [
+        "sit",
+        "phone"
+      ],
+      "label": "📱 刷手机",
+      "category": "signature"
+    },
+    "sleepy_yawn": {
+      "kind": "video",
+      "video": "anims/sleepy_yawn.webm",
+      "hitmask": "hitmasks/sleepy_yawn_hitmask.png",
+      "loop": true,
+      "tags": [
+        "sleepy",
+        "yawn"
+      ],
+      "label": "🥱 犯困哈欠",
+      "category": "signature"
+    },
+    "work_notebook": {
+      "kind": "video",
+      "video": "anims/work_notebook.webm",
+      "hitmask": "hitmasks/work_notebook_hitmask.png",
+      "loop": true,
+      "tags": [
+        "work",
+        "notebook"
+      ],
+      "label": "📝 记笔记",
+      "category": "signature"
+    },
+    "work_typing": {
+      "kind": "video",
+      "video": "anims/work_typing.webm",
+      "hitmask": "hitmasks/work_typing_hitmask.png",
+      "loop": true,
+      "tags": [
+        "work",
+        "typing"
+      ],
+      "label": "💻 敲笔记本办公",
+      "category": "signature"
+    },
+    "static_dock_sit": {
+      "kind": "static",
+      "image": "sprites/dock_sit.png",
+      "label": "🪑 静态坐姿",
+      "category": "core",
+      "menuVisible": false
+    },
+    "static_privacy_cover": {
+      "kind": "static",
+      "image": "sprites/privacy_cover.png",
+      "label": "🫣 静态捂眼",
+      "category": "core",
+      "menuVisible": false
+    },
+    "static_sleepy_yawn": {
+      "kind": "static",
+      "image": "sprites/sleepy_yawn.png",
+      "label": "🥱 静态哈欠",
+      "category": "core",
+      "menuVisible": false
+    },
+    "static_touch_warn": {
+      "kind": "static",
+      "image": "sprites/touch_warn.png",
+      "label": "☝️ 戳戳警告",
+      "category": "core",
+      "menuVisible": false
+    },
+    "static_work_notebook": {
+      "kind": "static",
+      "image": "sprites/work_notebook.png",
+      "label": "📝 静态记笔记",
+      "category": "core",
+      "menuVisible": false
+    }
+  },
+  "fallbacks": {
+    "idle_stand": "idle_calm",
+    "idle_stand_blink": "idle_calm",
+    "walk_step": "idle_calm",
+    "touch_happy": "idle_playful",
+    "wave_hello_hd": "wave_hello",
+    "wave_hello": "idle_playful",
+    "eat_rice": "idle_playful",
+    "open_arms": "idle_playful",
+    "star_eyes": "idle_playful",
+    "hold_face_star": "idle_playful",
+    "pose_catloaf_lie": "catloaf_playful",
+    "pose_sleep_hug_tail": "catloaf_calm",
+    "pose_drink_boba": "drink_boba",
+    "pose_work_laptop": "work_typing",
+    "type_left": "work_typing",
+    "type_right": "work_typing",
+    "pose_music_chill": "music_chill",
+    "music_groove": "music_chill",
+    "pose_music_drums": "music_groove",
+    "pose_edge_peek": "peek_bottom",
+    "pose_angry_tantrum": "angry_pout",
+    "pose_angry_hiss": "angry_pout",
+    "touch_angry": "angry_pout",
+    "state_overload": "dizzy_overload",
+    "cook_overload": "dizzy_overload",
+    "sad_cry": "dizzy_overload",
+    "mouse_shock": "dizzy_overload",
+    "dock_peek_left": "edge_peek",
+    "privacy_cover": "static_privacy_cover",
+    "touch_warn": "static_touch_warn",
+    "proud_hips": "static_touch_warn",
+    "sweet_reject": "static_touch_warn",
+    "dock_sit": "static_dock_sit",
+    "sit_phone": "static_dock_sit",
+    "sit_game": "static_dock_sit",
+    "work_notebook": "static_work_notebook",
+    "recite_poem": "static_work_notebook",
+    "sleepy_yawn": "static_sleepy_yawn",
+    "idle_yawn": "static_sleepy_yawn",
+    "wake_pillow": "static_sleepy_yawn",
+    "thinking": "work_notebook",
+    "sleep": "sleepy_yawn",
+    "default": "idle_calm"
+  },
+  "theme": {
+    "badgeIcon": "cat_paw",
+    "cursor": "cat_paw",
+    "accentColor": "#c084fc"
+  }
+}

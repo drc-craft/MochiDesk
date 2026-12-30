@@ -1,0 +1,16 @@
+@media (prefers-reduced-motion: no-preference) {
+  .stage-media[data-dissolve] {
+    transition: transform 300ms ease-out, opacity 200ms ease-in-out;
+  }
+
+  .stage-cushion {
+    transform-origin: 50% 92%;
+    animation: stage-cushion 240ms ease-in-out;
+  }
+}
+
+@keyframes stage-cushion {
+  0%, 100% { transform: scale(1, 1); }
+  32% { transform: scale(1.03, 0.96); }
+  68% { transform: scale(0.99, 1.015); }
+}

@@ -1,0 +1,45 @@
+.life-panel { accent-color: var(--hub-accent); }
+.life-panel :is(summary, h3) { font-size: 14px; font-weight: 650; }
+.life-panel summary { cursor: pointer; }
+.life-panel button { padding: 6px 9px; border-radius: 9px; white-space: nowrap; }
+.life-panel button:enabled:hover { box-shadow: 0 0 0 2px var(--hub-glow); }
+.life-panel button:disabled { opacity: .45; }
+.life-panel :is(select, input[type=number], input:not([type]), textarea) {
+  background: var(--hub-bg);
+  color: var(--hub-text);
+  border: 1px solid var(--hub-border);
+  padding: 6px 8px;
+  border-radius: 8px;
+  min-width: 0;
+}
+.life-panel select { max-width: 190px; }
+.life-panel input[type=number] { width: 72px; }
+.life-panel article { display: grid; gap: 10px; padding: 12px; border-radius: 12px; background: var(--hub-bg); }
+
+.life-card-header, .life-traits { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.life-card-header { justify-content: space-between; }
+.life-presets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.life-panel .life-preset {
+  display: grid; grid-template-rows: auto 1fr auto; gap: 9px;
+  padding: 15px; border: 1px solid var(--hub-border); border-radius: 14px; white-space: normal;
+}
+.life-panel .life-preset[aria-pressed=true] {
+  border-color: var(--hub-accent); box-shadow: inset 0 0 0 1px var(--hub-accent);
+}
+.life-preset strong { font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.life-preset .life-card-header { flex-wrap: nowrap; }
+.life-preset small { white-space: nowrap; font-size: 11px; }
+.life-intro {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  min-height: 3em; overflow: hidden; overflow-wrap: anywhere; line-height: 1.5;
+}
+.life-traits { gap: 5px; }
+.life-traits small { background: var(--hub-bg); border-radius: 20px; padding: 3px 8px; }
+.life-switch strong { font-size: 13px; }
+@media (max-width: 720px) { .life-presets { grid-template-columns: minmax(0, 1fr); } }
+.life-switch {
+  display: flex; gap: 16px; justify-content: space-between; align-items: center;
+  border-top: 1px solid var(--hub-border); padding: 12px 0; cursor: pointer;
+}
+.life-switch:last-child { padding-bottom: 0; }
+.life-switch small { display: block; font-size: 12px; margin-top: 4px; line-height: 1.5; }

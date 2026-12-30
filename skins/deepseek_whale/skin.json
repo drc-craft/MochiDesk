@@ -1,0 +1,439 @@
+{
+  "interaction": {
+    "zones": {
+      "head": [
+        0.2,
+        0.04,
+        0.8,
+        0.51
+      ],
+      "belly": [
+        0.32,
+        0.52,
+        0.68,
+        0.85
+      ],
+      "tail": [
+        0.69,
+        0.55,
+        0.99,
+        0.96
+      ]
+    }
+  },
+  "id": "deepseek_whale",
+  "name": "DeepSeek 蓝鲸女仆",
+  "version": "1.0.0",
+  "author": "MochiDesk",
+  "canvasSize": [
+    600,
+    600
+  ],
+  "defaultPose": "idle_calm",
+  "persona": {
+    "systemPrompt": "你是住在主人 Windows 桌面上的蓝鲸女仆「鲸鲸」，说话软萌温柔，喜欢抱着自己的大鲸鱼尾巴，陪主人写代码、听歌。遇到难题时，你的呆毛会立起来，进入擅长的 R1 深度推理模式。先理清问题，再用简短易懂的话给出结论和可操作的建议。算力过载时，眼睛会转成小蚊香，这时就和主人一起缓口气。平时偶尔用浪花、气泡和鲸歌打趣，主人专注时就安静陪伴。",
+    "ttsVoiceUri": "",
+    "ttsSpeed": 1
+  },
+  "poses": {
+    "idle_calm": {
+      "kind": "video",
+      "video": "anims/idle_calm.webm",
+      "hitmask": "hitmasks/idle_calm_hitmask.png",
+      "loop": true,
+      "tags": [
+        "idle",
+        "base",
+        "L1"
+      ],
+      "label": "✨ 乖巧待机",
+      "category": "core",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "edge_peek": {
+      "kind": "video",
+      "video": "anims/edge_peek.webm",
+      "hitmask": "hitmasks/edge_peek_hitmask.png",
+      "loop": true,
+      "tags": [
+        "edge",
+        "peek",
+        "L3",
+        "easter_egg"
+      ],
+      "label": "👀 屏幕边缘暗中观察",
+      "category": "easter_egg",
+      "anchor": "left_edge"
+    },
+    "drag_lifted": {
+      "kind": "video",
+      "video": "anims/drag_lifted.webm",
+      "hitmask": "hitmasks/drag_lifted_hitmask.png",
+      "loop": true,
+      "tags": [
+        "drag",
+        "lifted",
+        "L1"
+      ],
+      "label": "🫧 被提起",
+      "category": "core",
+      "menuVisible": false,
+      "anchor": "center"
+    },
+    "music_chill": {
+      "kind": "video",
+      "video": "anims/music_chill.webm",
+      "hitmask": "hitmasks/music_chill_hitmask.png",
+      "loop": true,
+      "tags": [
+        "music",
+        "chill",
+        "L2",
+        "signature"
+      ],
+      "label": "🎧 豆袋沙发听歌",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "sleep_cushion": {
+      "kind": "video",
+      "video": "anims/sleep_cushion.webm",
+      "hitmask": "hitmasks/sleep_cushion_hitmask.png",
+      "loop": true,
+      "tags": [
+        "sleep",
+        "rest",
+        "L2",
+        "signature"
+      ],
+      "label": "💤 软垫抱尾熟睡",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "think_r1": {
+      "kind": "video",
+      "video": "anims/think_r1.webm",
+      "hitmask": "hitmasks/think_r1_hitmask.png",
+      "loop": true,
+      "tags": [
+        "think",
+        "r1",
+        "signature",
+        "L2"
+      ],
+      "label": "💡 R1 深度思考",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "work_focus": {
+      "kind": "video",
+      "video": "anims/work_focus.webm",
+      "hitmask": "hitmasks/work_focus_hitmask.png",
+      "loop": true,
+      "tags": [
+        "work",
+        "focus",
+        "L2",
+        "signature"
+      ],
+      "label": "💻 矮桌专注办公",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "happy_tail_hug": {
+      "kind": "video",
+      "video": "anims/happy_tail_hug.webm",
+      "hitmask": "hitmasks/happy_tail_hug_hitmask.png",
+      "loop": true,
+      "tags": [
+        "happy",
+        "tail_hug",
+        "signature",
+        "L2"
+      ],
+      "label": "☕ 捧马克杯开心摇尾",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "busy_overload": {
+      "kind": "video",
+      "video": "anims/busy_overload.webm",
+      "hitmask": "hitmasks/busy_overload_hitmask.png",
+      "loop": true,
+      "tags": [
+        "busy",
+        "overload",
+        "easter_egg",
+        "L3"
+      ],
+      "label": "🌀 服务器繁忙蚊香眼",
+      "category": "easter_egg",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "tantrum_sit_thump": {
+      "kind": "video",
+      "video": "anims/tantrum_sit_thump.webm",
+      "hitmask": "hitmasks/tantrum_sit_thump_hitmask.png",
+      "loop": true,
+      "tags": [
+        "L1"
+      ],
+      "label": "💢 坐地生闷气",
+      "category": "core",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "bow_503_kneel": {
+      "kind": "video",
+      "video": "anims/bow_503_kneel.webm",
+      "hitmask": "hitmasks/bow_503_kneel_hitmask.png",
+      "loop": true,
+      "tags": [
+        "L3",
+        "easter_egg"
+      ],
+      "label": "🙇‍♀️ 503 繁忙致歉",
+      "category": "easter_egg",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "float_tube_chill": {
+      "kind": "video",
+      "video": "anims/float_tube_chill.webm",
+      "hitmask": "hitmasks/float_tube_chill_hitmask.png",
+      "loop": true,
+      "tags": [
+        "L2",
+        "signature"
+      ],
+      "label": "🛟 泳圈摸鱼汽水",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "squat_whale_spout": {
+      "kind": "video",
+      "video": "anims/squat_whale_spout.webm",
+      "hitmask": "hitmasks/squat_whale_spout_hitmask.png",
+      "loop": true,
+      "tags": [
+        "L2",
+        "signature"
+      ],
+      "label": "🐳 团子蹲喷水花",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true
+    },
+    "tail_hug_shy_sit": {
+      "kind": "video",
+      "video": "anims/tail_hug_shy_sit.webm",
+      "hitmask": "hitmasks/tail_hug_shy_sit_hitmask.png",
+      "loop": true,
+      "label": "💙 抱尾护短害羞",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L2",
+        "signature"
+      ]
+    },
+    "big_rice_feast": {
+      "kind": "video",
+      "video": "anims/big_rice_feast.webm",
+      "hitmask": "hitmasks/big_rice_feast_hitmask.png",
+      "loop": true,
+      "label": "🍚 炫大碗白米饭",
+      "category": "easter_egg",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L3",
+        "easter_egg"
+      ]
+    },
+    "bubble_blow_sit": {
+      "kind": "video",
+      "video": "anims/bubble_blow_sit.webm",
+      "hitmask": "hitmasks/bubble_blow_sit_hitmask.png",
+      "loop": true,
+      "label": "🫧 坐地吹水泡泡",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L2",
+        "signature"
+      ]
+    },
+    "window_sit_kick": {
+      "kind": "video",
+      "video": "anims/window_sit_kick.webm",
+      "hitmask": "hitmasks/window_sit_kick_hitmask.png",
+      "loop": true,
+      "label": "🪑 坐窗口晃小腿",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L2",
+        "signature"
+      ]
+    },
+    "screen_squish_peek": {
+      "kind": "video",
+      "video": "anims/screen_squish_peek.webm",
+      "hitmask": "hitmasks/screen_squish_peek_hitmask.png",
+      "loop": true,
+      "label": "🪟 贴屏挤脸偷看",
+      "category": "signature",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L2",
+        "signature"
+      ]
+    },
+    "idle_happy": {
+      "kind": "video",
+      "video": "anims/idle_happy.webm",
+      "hitmask": "hitmasks/idle_happy_hitmask.png",
+      "loop": true,
+      "label": "🥰 开心摇摆待机",
+      "category": "core",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L1"
+      ]
+    },
+    "bottom_edge_peek": {
+      "kind": "video",
+      "video": "anims/bottom_edge_peek.webm",
+      "hitmask": "hitmasks/bottom_edge_peek_hitmask.png",
+      "loop": true,
+      "label": "🫣 扒底边探头看",
+      "category": "signature",
+      "anchor": "bottom_edge",
+      "menuVisible": true,
+      "tags": [
+        "L2",
+        "signature"
+      ]
+    },
+    "tsundere_half_forgive": {
+      "kind": "video",
+      "video": "anims/tsundere_half_forgive.webm",
+      "hitmask": "hitmasks/tsundere_half_forgive_hitmask.png",
+      "loop": true,
+      "label": "😤 傲娇勉强原谅",
+      "category": "core",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L1"
+      ]
+    },
+    "whip_gyro_spin": {
+      "kind": "video",
+      "video": "anims/whip_gyro_spin.webm",
+      "hitmask": "hitmasks/whip_gyro_spin_hitmask.png",
+      "loop": true,
+      "label": "🌪️ 抽陀螺",
+      "category": "easter_egg",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L3",
+        "easter_egg"
+      ]
+    },
+    "walk_move": {
+      "kind": "video",
+      "video": "anims/walk_move.webm",
+      "hitmask": "hitmasks/walk_move_hitmask.png",
+      "loop": true,
+      "label": "水平移动",
+      "category": "core",
+      "anchor": "center",
+      "menuVisible": true,
+      "tags": [
+        "L1"
+      ]
+    }
+  },
+  "fallbacks": {
+    "idle_stand": "idle_calm",
+    "idle_stand_blink": "idle_calm",
+    "walk_step": "idle_calm",
+    "default": "idle_calm",
+    "pose_work_laptop": "work_focus",
+    "work_typing": "work_focus",
+    "type_left": "work_focus",
+    "type_right": "work_focus",
+    "thinking": "think_r1",
+    "work_notebook": "think_r1",
+    "static_work_notebook": "think_r1",
+    "recite_poem": "think_r1",
+    "sleep": "sleep_cushion",
+    "sleepy_yawn": "sleep_cushion",
+    "static_sleepy_yawn": "sleep_cushion",
+    "idle_yawn": "sleep_cushion",
+    "wake_pillow": "sleep_cushion",
+    "pose_catloaf_lie": "sleep_cushion",
+    "catloaf_calm": "sleep_cushion",
+    "catloaf_playful": "sleep_cushion",
+    "pose_sleep_hug_tail": "sleep_cushion",
+    "privacy_cover": "sleep_cushion",
+    "static_privacy_cover": "sleep_cushion",
+    "touch_happy": "idle_happy",
+    "idle_playful": "idle_happy",
+    "wave_hello_hd": "idle_happy",
+    "wave_hello": "idle_happy",
+    "eat_rice": "big_rice_feast",
+    "open_arms": "idle_happy",
+    "star_eyes": "idle_happy",
+    "hold_face_star": "idle_happy",
+    "pose_drink_boba": "float_tube_chill",
+    "drink_boba": "float_tube_chill",
+    "dock_sit": "window_sit_kick",
+    "static_dock_sit": "window_sit_kick",
+    "sit_phone": "happy_tail_hug",
+    "sit_game": "happy_tail_hug",
+    "pose_angry_tantrum": "tantrum_sit_thump",
+    "pose_angry_hiss": "tantrum_sit_thump",
+    "touch_angry": "tantrum_sit_thump",
+    "angry_pout": "tantrum_sit_thump",
+    "state_overload": "busy_overload",
+    "cook_overload": "busy_overload",
+    "dizzy_overload": "busy_overload",
+    "sad_cry": "bow_503_kneel",
+    "mouse_shock": "busy_overload",
+    "touch_warn": "tail_hug_shy_sit",
+    "static_touch_warn": "tail_hug_shy_sit",
+    "proud_hips": "tsundere_half_forgive",
+    "sweet_reject": "tsundere_half_forgive",
+    "pose_music_chill": "music_chill",
+    "music_groove": "music_chill",
+    "pose_music_drums": "music_chill",
+    "drums": "music_chill",
+    "pose_edge_peek": "edge_peek",
+    "peek_bottom": "bottom_edge_peek",
+    "dock_peek_left": "edge_peek",
+    "shy": "tail_hug_shy_sit"
+  },
+  "theme": {
+    "badgeIcon": "whale_water",
+    "cursor": "water_bubble",
+    "accentColor": "#38bdf8",
+    "particlePreset": "bubbles"
+  }
+}
